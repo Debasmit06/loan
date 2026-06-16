@@ -1,0 +1,6 @@
+Loan_ID,Gender,Married,Dependents,Education,Self_Employed,ApplicantIncome,CoapplicantIncome,LoanAmount,Loan_Amount_Term,Credit_History,Property_Area,Loan_Status,Cibil_Score,Income
+LP001002,Male,No,0,Graduate,No,15000,0,128000,360,1,Urban,Y,720,15000
+LP001003,Male,Yes,1,Graduate,No,5000,2000,60000,360,1,Rural,N,600,5000
+LP001004,Male,Yes,0,Not Graduate,No,10000,0,100000,360,1,Urban,Y,680,10000
+LP001005,Male,Yes,0,Graduate,No,12000,5000,120000,360,1,Urban,Y,710,12000
+LP001006,Male,No,0,Graduate,No,20000,0,141000,360,1,Urban,Y,760,20000
